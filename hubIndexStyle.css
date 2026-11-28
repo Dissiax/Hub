@@ -1,3 +1,7 @@
+a {
+  border-top: 22px solid black;
+}
+
 @container (height < 44px) {
   a {
     border-top: 22px solid red;
