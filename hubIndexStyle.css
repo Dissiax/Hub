@@ -1,15 +1,13 @@
-a {
-  padding-top: 22px;
-}
 
 li {
+  display: block;
   container-type: size;
   height: 1rem;
 }
 
 @container (height < 44px) {
   a {
-    border-top: 22px solid red;
-    border-bottom: 22px solid red;
+    padding-top: 22px;
+    padding-bottom: 22px;
   }
 }
