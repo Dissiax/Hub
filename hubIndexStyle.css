@@ -6,10 +6,10 @@ li:has(a) {
 
 li {
   align-content: center;
-  border: 1px solid grey;
 }
 
 .green {
+  align-content: center;
   container-type: size;
 }
 
