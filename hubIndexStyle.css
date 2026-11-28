@@ -1,5 +1,5 @@
 @container (height < 44px) {
-  li {
+  a {
     border-top: 22px solid red;
     border-bottom: 22px solid red;
   }
