@@ -1,5 +1,5 @@
 a {
-  border-top: 22px solid black;
+  padding-top: 22px solid black;
 }
 
 @container (height < 44px) {
