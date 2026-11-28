@@ -1,4 +1,6 @@
-li {
-  border-top: 0.125em solid #00000000;
-  border-bottom: 0.125em solid #00000000;
+@container (height < 44px) {
+  li {
+    border-top: 22px solid #00000000;
+    border-bottom: 22px solid #00000000;
+  }
 }
