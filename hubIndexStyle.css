@@ -1,14 +1,12 @@
 
 li {
-  display: block;
   container-type: size;
-  height: max(1rem,44px);
+  min-height: 44px;
+  /*height: max(1rem,44px);*/
 }
 
-@container (height < 44px) {
+@container (height > 22px) {
   a {
-    display: block;
-    padding-top: 22px;
-    padding-bottom: 22px;
+    color: #00F000;
   }
 }
