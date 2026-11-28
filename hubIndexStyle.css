@@ -1,5 +1,5 @@
 
-li:has(>a) {
+li:has(a) {
   min-height: 44px;
   /*height: max(1rem,44px);*/
 }
