@@ -2,6 +2,11 @@ a {
   padding-top: 22px;
 }
 
+li {
+  container-type: size;
+  height: 1rem;
+}
+
 @container (height < 44px) {
   a {
     border-top: 22px solid red;
