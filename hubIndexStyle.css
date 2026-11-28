@@ -1,15 +1,15 @@
 
-a {
+li:has(>a) {
   min-height: 44px;
   /*height: max(1rem,44px);*/
 }
 
-span {
+.green {
   container-type: size;
 }
 
 @container (height < 100px) {
   a {
-    color: #00F000;
+    color: #00F000FF;
   }
 }
