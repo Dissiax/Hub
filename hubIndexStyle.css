@@ -4,6 +4,11 @@ li:has(>a) {
   /*height: max(1rem,44px);*/
 }
 
+li {
+  align-content: center;
+  border: 1px solid grey;
+}
+
 .green {
   container-type: size;
 }
