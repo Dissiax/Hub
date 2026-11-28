@@ -1,8 +1,11 @@
 
 li {
-  container-type: size;
   min-height: 44px;
   /*height: max(1rem,44px);*/
+}
+
+span {
+  container-type: size;
 }
 
 @container (height > 22px) {
