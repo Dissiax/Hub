@@ -2,7 +2,7 @@
 li {
   display: block;
   container-type: size;
-  height: 2rem;
+  height: max(1rem,44px);
 }
 
 @container (height < 44px) {
