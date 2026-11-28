@@ -1,8 +1,4 @@
 li {
-  margin-top: 0.25em;
-  margin-bottom: 0.25em;
-  padding-top: 0.25em;
-  padding-bottom: 0.25em;
-  border-top: 0.25em solid #00000000;
-  border-bottom: 0.25em solid #00000000;
+  border-top: 0.125em solid #00000000;
+  border-bottom: 0.125em solid #00000000;
 }
