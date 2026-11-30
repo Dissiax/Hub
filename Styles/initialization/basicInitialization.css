@@ -1,0 +1,17 @@
+@charset "UTF-8";
+
+body {
+box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scrollbar-width: auto;
+  scrollbar-color: initial initial;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 1rem;
+}
