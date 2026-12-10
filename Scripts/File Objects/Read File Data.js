@@ -1,3 +1,4 @@
 function readContent(file) {
-  let reader = 
+  let reader = new FileReader();
+  reader.onload = 
 }
