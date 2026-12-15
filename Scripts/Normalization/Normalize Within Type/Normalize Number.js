@@ -6,6 +6,8 @@
  * @param {boolean} [userConfig.isAdmin=false]
  */
 export default function normalizeNumber(input, options = {}) {
-  defaultInput ??= 0;
-  
+  options.step ??= 0;
+  options.origin ??= 0;
+  options.high ??= 0;
+  options.low ??= 0;
 }
